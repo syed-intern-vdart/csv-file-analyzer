@@ -1,0 +1,15 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 15:10:07
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+[28/Apr/2026 15:14:21] "POST /api/upload-csv/ HTTP/1.1" 200 433
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:156: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(csv_session.raw_data)
+[28/Apr/2026 15:14:24] "POST /api/auto-correct/ HTTP/1.1" 200 306
+Not Found: /api/download/
+[28/Apr/2026 15:14:28] "GET /api/download/?format=xlsx HTTP/1.1" 404 23

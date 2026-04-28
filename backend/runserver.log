@@ -1,0 +1,317 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 15:41:52
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 15:44:17
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+[28/Apr/2026 15:45:04] "POST /api/upload-csv/ HTTP/1.1" 200 433
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:156: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(csv_session.raw_data)
+[28/Apr/2026 15:45:05] "POST /api/auto-correct/ HTTP/1.1" 200 306
+Not Found: /api/download/
+[28/Apr/2026 15:45:07] "GET /api/download/?format=xlsx HTTP/1.1" 404 23
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 15:47:24
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 15:47:32
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 15:47:52
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+[28/Apr/2026 15:48:45] "POST /api/upload-csv/ HTTP/1.1" 200 433
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:230: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+[28/Apr/2026 15:48:48] "POST /api/download/ HTTP/1.1" 200 61
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:156: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(csv_session.raw_data)
+[28/Apr/2026 15:48:52] "POST /api/auto-correct/ HTTP/1.1" 200 306
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:230: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+[28/Apr/2026 15:48:54] "POST /api/download/ HTTP/1.1" 200 85
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:230: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+[28/Apr/2026 15:48:57] "POST /api/download/ HTTP/1.1" 200 5001
+[28/Apr/2026 15:49:01] "POST /api/feedback/ HTTP/1.1" 201 93
+[28/Apr/2026 15:58:41] "POST /api/upload-csv/ HTTP/1.1" 200 1062
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:156: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(csv_session.raw_data)
+[28/Apr/2026 15:59:18] "POST /api/auto-correct/ HTTP/1.1" 200 1427
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:195: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+[28/Apr/2026 15:59:38] "POST /api/fill-null/ HTTP/1.1" 200 1407
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:230: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+[28/Apr/2026 15:59:58] "POST /api/download/ HTTP/1.1" 200 3298
+[28/Apr/2026 16:00:02] "POST /api/feedback/ HTTP/1.1" 201 93
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:02:47
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:4: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:02:57
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\api\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:4: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:03:12
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:4: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:07:00
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:4: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:07:08
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+[28/Apr/2026 16:07:41] "POST /api/upload-csv/ HTTP/1.1" 200 1062
+[28/Apr/2026 16:08:12] "OPTIONS /api/analyze/ HTTP/1.1" 200 0
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:19: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(df_json)
+Internal Server Error: /api/analyze/
+[28/Apr/2026 16:08:12] "POST /api/analyze/ HTTP/1.1" 500 198
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:5: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:10:00
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:5: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:10:21
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+[28/Apr/2026 16:14:03] "OPTIONS /api/upload-csv/ HTTP/1.1" 200 0
+[28/Apr/2026 16:14:06] "POST /api/upload-csv/ HTTP/1.1" 200 1062
+[28/Apr/2026 16:14:23] "POST /api/upload-csv/ HTTP/1.1" 200 1062
+[28/Apr/2026 16:14:26] "OPTIONS /api/auto-correct/ HTTP/1.1" 200 0
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:157: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(csv_session.raw_data)
+[28/Apr/2026 16:14:29] "POST /api/auto-correct/ HTTP/1.1" 200 1427
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:231: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+[28/Apr/2026 16:28:01] "POST /api/download/ HTTP/1.1" 200 3293
+C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\auth\aio\credentials.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py:5: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:33:31
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\api\utils\gemini.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:34:05
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:35:27
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:35:34
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+[28/Apr/2026 16:36:17] "POST /api/upload-csv/ HTTP/1.1" 200 1062
+c:\Users\academytraining\Desktop\syed\project base(2)\backend\api\views.py:275: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  df = pd.read_json(json_data)
+Internal Server Error: /api/analyze/
+[28/Apr/2026 16:36:41] "POST /api/analyze/ HTTP/1.1" 500 1829
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 28, 2026 - 16:39:41
+Django version 4.2.7, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8001/
+Quit the server with CTRL-BREAK.
+
+C:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py changed, reloading.
+Traceback (most recent call last):
+  File "c:\Users\academytraining\Desktop\syed\project base(2)\backend\manage.py", line 11, in <module>
+    execute_from_command_line(sys.argv)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\management\__init__.py", line 442, in execute_from_command_line
+    utility.execute()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\management\__init__.py", line 382, in execute
+    settings.INSTALLED_APPS
+  File "C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\conf\__init__.py", line 102, in __getattr__
+    self._setup(name)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\conf\__init__.py", line 89, in _setup
+    self._wrapped = Settings(settings_module)
+                    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\conf\__init__.py", line 217, in __init__
+    mod = importlib.import_module(self.SETTINGS_MODULE)
+  File "C:\Users\academytraining\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1022, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1160, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1090, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "c:\Users\academytraining\Desktop\syed\project base(2)\backend\config\settings.py", line 113
+    GEMINI_API_KEY = AIzaSyCgHUyqd_cvDHz4PsvoZ8Qb86d-AnB0mJ0'
+                                                            ^
+SyntaxError: unterminated string literal (detected at line 113)
